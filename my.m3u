@@ -1,4 +1,6 @@
 #EXTM3U url-tvg="https://vse-tv.net/tvguide/vse-tv-lite.xml.gz" cache=2000
+https://ru.vse-tv.net/playlists.html
+
 #EXTINF:-1 group-title="VHS" tvg-logo="https://vse-tv.net/picon/ditv.gif",DITV VHS FHD
 https://cdn.vse-tv.net/tv/F3sNTSYMfzoack90NCUxbx8=
 #EXTINF:-1 group-title="VHS" tvg-logo="https://vse-tv.net/picon/ditv.gif",DITV Альянс Вольных Переводчиков FHD
